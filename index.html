@@ -122,25 +122,22 @@
 
       <section class="section hero" aria-label="home">
         <div class="container">
-
           <h1 class="h1 hero-title">
             <strong class="strong">Hey, we’re Blogy.</strong> See our thoughts, stories and ideas.
           </h1>
-
           <div class="wrapper">
-
-            <form action="" class="newsletter-form">
-              <input type="email" name="email_address" placeholder="Your email address" class="email-field">
-
+            <form action="" class="newsletter-form" id="newsletterForm">
+              <input type="email" name="email_address" placeholder="Your email address" class="email-field" required>
               <button type="submit" class="btn">Subscribe</button>
             </form>
-
+            <!-- Success Message -->
+            <p class="success-message" style="display: none; color: green; margin-top: 10px;">
+              Thank you for subscribing! You'll now receive our latest updates and exclusive content.
+            </p>
             <p class="newsletter-text">
               Get the email newsletter and unlock access to members-only content and updates
             </p>
-
           </div>
-
         </div>
       </section>
 
