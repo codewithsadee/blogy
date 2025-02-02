@@ -57,3 +57,21 @@ const toggleSearchBar = function () {
 }
 
 addEventOnElem(searchTogglers, "click", toggleSearchBar);
+
+// JavaScript for Success Message 
+
+document.getElementById('newsletterForm').addEventListener('submit', function (event) {
+  event.preventDefault(); // Prevent the form from submitting
+
+  // Simulate successful subscription
+  const successMessage = document.querySelector('.success-message');
+  successMessage.style.display = 'block'; // Show the success message
+
+  // Hide the success message after 5 seconds
+  setTimeout(() => {
+    successMessage.style.display = 'none';
+  }, 5000);
+
+  // Clear the input field
+  this.reset();
+});
